@@ -1,0 +1,41 @@
+ 
+img {
+    max-width:100%
+}
+
+@keyframes infiniteScroll {
+  from {transform: translateX(0)}
+  to {transform: translateX(-50%)}
+}
+.container {
+  width: 100%;
+  overflow-x: visible;
+}
+.horizontal-scrolling-items {
+  display: flex;
+  font-size: 40px;
+  width: 3000px;
+  animation-name: infiniteScroll;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  cursor: url(smalldollarsign.png), auto;
+}
+.horizontal-scrolling-items__item {
+  white-space: nowrap;
+}
+
+.container{ 
+
+    display: flex;
+flex-direction: column;
+}
+
+.first-line{
+    width: 500px;
+    height: 400px;
+}
+.element{
+    width: 600px;
+    height: 400px;
+}
